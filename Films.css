@@ -1,0 +1,58 @@
+
+.FilmsGrande {
+    overflow: hidden; /* esconde o que sai da tela */
+    display: flex;
+    flex-direction: column; /* Organiza em coluna */
+    justify-content: flex-start; /* Alinha ao topo */
+    width: 100%;        
+    box-shadow: 0px 30px 80px rgba(0, 0, 0, 0.8);
+    /* box-shadow: offset-x offset-y blur-radius spread-radius color;
+    offset-x: +direita / -esquerda
+    offset-y: +baixo   / -cima
+    blur-radius: desfoque da sombra + mais desfoque
+    spread-radius: tamanho extra da sombra (opcional)
+    color: cor da sombra */   
+}
+
+.slider-Films {
+    display: flex;             
+    height: 100vh; 
+    transition: transform 0.6s ease-in-out;
+    will-change: transform;
+    backface-visibility: hidden;          
+}
+
+
+.capaFilms {
+    flex: 0 0 100%;
+    position: relative; 
+    overflow: hidden; 
+    display: none;          /* transforma em flex container */
+    align-items: center;    /* centraliza verticalmente */
+    justify-content: flex-start; /* mantém conteúdo à esquerda */
+    overflow-wrap: break-word; /* quebra palavras longas */
+    word-break: break-word; 
+}
+
+
+@media (max-width: 1048px) {
+
+    .slider-Films {
+        display: flex;            
+        height: clamp(75vh, 70vh, 75vh);               
+    } 
+    
+}
+
+@media (max-width: 550px) {
+
+    .slider-Films {
+        display: flex;            
+        height: clamp(60vh, 65vh, 65vh);               
+    }
+
+    .capaFilms {
+        align-items: end;
+    }
+}
+

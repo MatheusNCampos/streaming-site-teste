@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>List</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Films.css">
+    <link href="https://fonts.cdnfonts.com/css/hbo-max-2" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..
+    800&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body class="films-page homebody">
+    <div class="menu" class="FilmsGrande">
+        <img src="assets/logo.png" class="logo-home">
+            <div class="menu2">
+                <ul class="menu-list">
+                    <li><a class="letra" href="home.html">TELA INICIAL</a></li>
+                    <li><a class="letra" href="Films.html">FILMES</a></li>
+                    <li><a class="letra" href="#">SÉRIES</a></li>
+                    <li><a class="letraM" href="#">MINHA LISTA</a></li>
+                </ul>
+                    <form class="barra-pesquisa">
+                        <input type="text" name="q" placeholder="Pesquisar..." autocomplete="off">
+                            <button type="button" class="btn-lupa">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="lupa" viewBox="0 0 16 16">
+                                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 
+                                    0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                                </svg>
+                            </button>
+                        </input>
+                    </form>
+                
+                    <button type="button" class="btn-user">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="user" viewBox="0 0 16 16">
+                            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                            <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 
+                            5.468 2.37A7 7 0 0 0 8 1"/>
+                        </svg>
+                    </button>
+
+                    <button class="menu-btn">
+                        <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.75 24.75">
+                            <path d="M0,3.875c0-1.104,0.896-2,2-2h20.75c1.104,0,2,0.896,2,2s-0.896,2-2,2H2C0.896,5.875,0,4.979,0,3.875z 
+                                M22.75,10.375H2c-1.104,0-2,0.896-2,2c0,1.104,0.896,2,2,2h20.75c1.104,0,2-0.896,2-2
+                                C24.75,11.271,23.855,10.375,22.75,10.375z 
+                                M22.75,18.875H2c-1.104,0-2,0.896-2,2s0.896,2,2,2h20.75c1.104,0,2-0.896,2-2
+                                S23.855,18.875,22.75,18.875z"/>
+                        </svg>
+                    </button>
+            </div>
+    </div>
+
+    <br>
+    <br>
+    <br>
+
+    <div class="titulos">
+        <p>
+            <H1 class="palavra" >Continuar Assistindo</H1>
+        </p>
+    </div>
+    <div id="carrossel-aleatorio" class="carousel-wrapper">
+        <div class="scroll">
+            <div class="group">
+
+                <div class="topico">
+                    <a href="Films.html?id=the_batman">
+                    <div class="filme1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico" >
+                    <a href="Films.html?id=batman_tdk">
+                    <div class="filme2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanTDKLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=contador">
+                    <div class="filme3">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/ContadorLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+        
+                <div class="topico">
+                    <a href="Films.html?id=Rick">
+                    <div class="serie1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/RickMortyLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+        
+                <div class="topico">
+                    <div class="serie2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="Pinguim" src="assets/PinguimLogo.png">
+                    </div>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=Duna">
+                    <div class="filme6">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/DunaLogo.webp">
+                    </div>
+                    </a>
+                </div>
+
+            </div>
+        </div >
+
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+        
+    </div> 
+
+        <div class="titulos">
+        <p>
+            <H1 class="palavra" >Lista para assitir - Filmes</H1>
+        </p>
+    </div>
+    <div id="carrossel-aleatorio" class="carousel-wrapper">
+        <div class="scroll">
+            <div class="group">
+
+                <div class="topico" >
+                    <a href="Films.html?id=superman">
+                    <div class="filme7">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/SupermanLogo.webp">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=Duna">
+                    <div class="filme6">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/DunaLogo.webp">
+                    </div>
+                    </a>
+                </div>
+
+                        
+                <div class="topico">
+                    <a href="Films.html?id=esquadrao">
+                    <div class="filme8">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/EsquadraoSuicidaLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="topico" >
+                    <a href="Films.html?id=batman_tdk">
+                    <div class="filme2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanTDKLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="topico">
+                    <a href="Films.html?id=the_batman">
+                    <div class="filme1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+            </div>
+        </div >
+
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+    </div> 
+
+
+    <div class="titulos">
+        <p>
+            <H1 class="palavra" >Lista para assitir - Séries</H1>
+        </p>
+    </div>
+    <div id="carrossel-aleatorio" class="carousel-wrapper">
+        <div class="scroll">
+            <div class="group">
+
+                <div class="topico" >
+                    <a href="Films.html?id=Rick">
+                    <div class="serie1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/RickMortyLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=###">
+                    <div class="serie3">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/tbbt.webp">
+                    </div>
+                    </a>
+                </div>
+
+                        
+                <div class="topico">
+                    <a href="Films.html?id=pacificador">
+                    <div class="serie4">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/PacificadorLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="topico" >
+                    <a href="Films.html?id=###">
+                    <div class="serie2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="Pinguim" src="assets/PinguimLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+
+                <div class="topico">
+                    <a href="Films.html?id=###">
+                    <div class="serie5">
+                    </div>
+                    <div class="conteudo">
+                        <img class="Pinguim" src="assets/CasaDragaoLogo.webp">
+                    </div>
+                    </a>
+                </div>
+
+            </div>
+        </div >
+
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+    </div> 
+
+    
+    <footer>
+        <div class="footer-container">
+            <p class="copyright-text">
+                © 2026 • <strong>Projeto de Portfólio</strong> • Desenvolvido por Matheus Nunes.
+            </p>
+            <p class="disclaimer">
+                Este é um projeto sem fins lucrativos, criado para demonstrar habilidades em 
+                Design e Front-end. Nenhuma violação de direitos autorais é pretendida.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
+
+
+

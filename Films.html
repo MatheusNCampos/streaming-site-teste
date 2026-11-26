@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Films</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Films.css">
+    <link href="https://fonts.cdnfonts.com/css/hbo-max-2" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..
+    800&family=Orbitron:wght@400..900&display=swap" rel="stylesheet">
+</head>
+<body class="films-page homebody">
+    <div class="menu" class="FilmsGrande">
+        <img src="assets/logo.png" class="logo-home">
+            <div class="menu2">
+                <ul class="menu-list">
+                    <li><a class="letra" href="home.html">TELA INICIAL</a></li>
+                    <li><a class="letra" href="#">FILMES</a></li>
+                    <li><a class="letra" href="#">SÉRIES</a></li>
+                    <li><a class="letraM" href="List.html">MINHA LISTA</a></li>
+                </ul>
+                    <form class="barra-pesquisa">
+                        <input type="text" name="q" placeholder="Pesquisar..." autocomplete="off">
+                            <button type="button" class="btn-lupa">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="lupa" viewBox="0 0 16 16">
+                                    <path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 
+                                    0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/>
+                                </svg>
+                            </button>
+                        </input>
+                    </form>
+                
+                    <button type="button" class="btn-user">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor" class="user" viewBox="0 0 16 16">
+                            <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+                            <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 
+                            5.468 2.37A7 7 0 0 0 8 1"/>
+                        </svg>
+                    </button>
+
+                    <button class="menu-btn">
+                        <svg class="menu-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.75 24.75">
+                            <path d="M0,3.875c0-1.104,0.896-2,2-2h20.75c1.104,0,2,0.896,2,2s-0.896,2-2,2H2C0.896,5.875,0,4.979,0,3.875z 
+                                M22.75,10.375H2c-1.104,0-2,0.896-2,2c0,1.104,0.896,2,2,2h20.75c1.104,0,2-0.896,2-2
+                                C24.75,11.271,23.855,10.375,22.75,10.375z 
+                                M22.75,18.875H2c-1.104,0-2,0.896-2,2s0.896,2,2,2h20.75c1.104,0,2-0.896,2-2
+                                S23.855,18.875,22.75,18.875z"/>
+                        </svg>
+                    </button>
+            </div>
+    </div>
+
+ <div class="FilmsGrande" alt="CarroselFilmes" id="Carousel-Films">
+        <div class="slider-Films" id="slider-Films" alt="Slide">
+
+            
+        <div class="capaFilms" data-id="superman">
+            <div class="poster">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/SupermanLogo.webp">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">13+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2h 10min</span>
+                    <span class="item">Super-Herói / Ação</span>
+                </div>
+                <h1 class="subtextoG">Top 1 no país</h1>
+                <p class="subtexto">O filme de James Gunn acompanha o Homem de Aço enquanto ele reconcilia sua herança com 
+                    sua criação humana, tornando-se a personificação da verdade e da justiça em um mundo no qual um homem o 
+                    considera a maior ameaça à humanidade.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/FXLzObVb0pI?si=lARtVOnd2n76rIpH" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/fvng7W1T9R4?si=FNzcoNjScfX3G3LT" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+      
+        <div class="capaFilms" alt="EsquadraoSuicida" data-id="esquadrao">
+            <div class="poster2">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/EsquadraoSuicidaLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">16+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2h 08min</span>
+                    <span class="item">Super-Herói / Ação</span>
+                </div>
+                <h1 class="subtextoG">Top 2 no país</h1>
+                <p class="subtexto">O governo envia os supervilões mais perigosos do mundo para a remota ilha de 
+                    Corto Maltese, repleta de inimigos. Armados com armas de alta tecnologia, eles viajam pela selva 
+                    perigosa em uma missão de busca e destruição com o Coronel Rick Flag.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/hKohv6A2zRE?si=NXxqxhADBM0ZACn0" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/bsvOMvwivY4?si=JPvsTu1Br0l60bVh" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="capaFilms" alt="Pacificador" data-id="pacificador">
+            <div class="poster3">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/PacificadorLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">18+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2 temporadas</span>
+                    <span class="item">Super-Herói / Ação</span>
+                </div>
+                <h1 class="subtextoG">Top 1 no Séries</h1>
+                <p class="subtexto">Na 2ª temporada, o Pacificador descobre um mundo alternativo onde a vida é tudo 
+                    o que ele deseja. Mas essa descoberta também o força a encarar seu passado traumático e tomar o 
+                    futuro em suas próprias mãos.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/YhIuMXlLlu8?si=u3ACBRWItqF4SYbY" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/vEBiPJTBTOE?si=TcCpDOQsfXtITVja" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="capaFilms" alt="TheBatman" data-id="the_batman">
+            <div class="poster5">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/BatmanLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">14+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2h 56m</span>
+                    <span class="item">Super-Herói / Ação</span>
+                </div>
+                <h1 class="subtextoG">Top 3 no País</h1>
+                <p class="subtexto">Após dois anos espreitando as ruas como Batman, Bruce Wayne se encontra nas profundezas mais sombrias de Gotham City. 
+                    Com poucos aliados confiáveis, o vigilante solitário se estabelece como a personificação da vingança para a população.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/RXgsZUXx5Tg?si=32OsLJkDM74onW1Z" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/HJv4LQxbVEA?si=B-auewK3GfG9pWxJ" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="capaFilms" alt="Contador" data-id="contador">
+            <div class="poster6">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/ContadorLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">16+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2h 8m</span>
+                    <span class="item">Ação / Thriller</span>
+                </div>
+                <h1 class="subtextoG">Top 4 no País</h1>
+                <p class="subtexto">Ben Affleck estrela este thriller repleto de ação como Christian Wolff, 
+                    um contador autista que é especialista em matemática e combate. Como contador, Wolff "acerta" as contas 
+                    dos criminosos mais perigosos do mundo.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/kk8Pn4peBKY?si=y05mLAVoq7h9KcbT" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/AP3fTyPoxgQ?si=umTB1KHHi-3w0fY7" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="capaFilms" alt="BatmanTDK" data-id="batman_tdk">
+            <div class="poster7">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/BatmanTDKLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">14+</span>
+                    </div> 
+                    <span class="item">2023</span>
+                    <span class="item">2h 8m</span>
+                    <span class="item">Super-Herói / Ação</span>
+                </div>
+                <h1 class="subtextoG">Top 5 no País</h1>
+                <p class="subtexto"> Dirigido por Christopher Nolan, Batman com a ajuda do tenente Jim Gordon 
+                    e do promotor público Harvey Dent, pretende destruir para sempre o crime organizado em Gotham,
+                    mas haverá consequencias imprevistas quando um novo criminoso, o Coringa, surge para semear o caos e a anarquia na cidade.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/JZgyV8gXV1M?si=Q-gmbu7x2S2NQ2W1" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/zqfz04yCTnE?si=jFON_7k0vKnL1oTh" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>  
+        
+        <div class="capaFilms" alt="RickMorty" data-id="Rick">
+            <div class="poster4">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/RickMortyLogo.png">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">16+</span>
+                    </div> 
+                    <span class="item">2013</span>
+                    <span class="item">8 temporadas</span>
+                    <span class="item">Ficção Ciêntifica / Animação</span>
+                </div>
+                <h1 class="subtextoG">Top 2 no Séries</h1>
+                <p class="subtexto">Este programa ensina a respeitar o idoso, mesmo que seja um alcoólatra perigoso, 
+                    que vive em uma realidade paralela e que é seu próprio avô.
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/RZTTW2NIwDg?si=iMzA98Thcu64aTWp" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/W6TVcu1kznk?si=GJJxnv9S4y8tvwDB" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="capaFilms" alt="Duna" data-id="Duna">
+            <div class="poster8">
+            </div>
+            <div class="info-capa">
+                <img class="logo-filme" src="assets/DunaLogo.webp">
+                <div class="descricao"> 
+                    <div class="icon-age">
+                        <span class="circle"></span>
+                        <span class="age">14+</span>
+                    </div> 
+                    <span class="item">2024</span>
+                    <span class="item">2h 46m</span>
+                    <span class="item">Ficção Ciêntifica / Animação</span>
+                </div>
+                <h1 class="subtextoG">Top 6 no País</h1>
+                <p class="subtexto">Paul Atreides se une a Chani e aos Fremen enquanto busca vingança contra os conspiradores 
+                    que destruíram sua família. Enfrentando uma escolha entre o amor de sua vida e o destino do universo, ele 
+                    deve evitar um futuro terrível que só ele pode prever.
+
+                </p>
+                <div class="button">
+                    <a href="https://youtu.be/b0dKrygO6FU?si=5_1TBFvMt1S31j1o" target="_blank">
+                        <button class="btnplay">
+                            <svg class="svg" viewBox="0 0 24 24">
+                                <path d="M3 22V2l18 10L3 22z"></path>
+                            </svg>
+                            PLAY
+                        </button>
+                    </a>
+                    <a href="https://youtu.be/QqmbrvluQRA?si=qIrm4mX1rOCjp_Mf" target="_blank">
+                        <button class="btntrailer">TRAILER</button>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+    </div>
+
+
+    <div class="titulos">
+        <p></p>
+            <H1 class="palavra" >Filmes semelhantes</H1>
+        <p></p>
+    </div>
+    <div class="carousel-wrapper" id="carousel-oscar" data-type="oscar">
+        <div class="scroll">
+            <div class="group">
+
+                
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+               
+        
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                          
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                             
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                                          
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>      
+                                             
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>  
+                
+
+            </div>
+        </div >
+    
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+    </div>
+
+
+    <div class="titulos">
+        <p>
+            <H1 class="palavra" >Séries semelhantes</H1>
+        </p>
+    </div>
+    <div class="carousel-wrapper" id="carousel-series"  data-type="series"> 
+        <div class="scroll">
+            <div class="group">
+
+                
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+               
+        
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                          
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                             
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                                          
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>
+                
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>      
+                                             
+
+                <div class="FilesCapa">
+                    <div class="Films">
+                    </div>
+                </div>  
+                
+
+            </div>
+        </div >
+    
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+    </div>
+
+    
+    <div class="titulos">
+        <p>
+            <H1 class="palavra" >Continuar Assistindo</H1>
+        </p>
+    </div>
+    <div id="carrossel-aleatorio" class="carousel-wrapper">
+        <div class="scroll">
+            <div class="group">
+
+                <div class="topico">
+                    <a href="Films.html?id=the_batman">
+                    <div class="filme1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico" >
+                    <a href="Films.html?id=batman_tdk">
+                    <div class="filme2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/BatmanTDKLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=contador">
+                    <div class="filme3">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/ContadorLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+        
+                <div class="topico">
+                    <a href="Films.html?id=Rick">
+                    <div class="serie1">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/RickMortyLogo.png">
+                    </div>
+                    </a>
+                </div>
+
+        
+                <div class="topico">
+                    <div class="serie2">
+                    </div>
+                    <div class="conteudo">
+                        <img class="Pinguim" src="assets/PinguimLogo.png">
+                    </div>
+                </div>
+
+                <div class="topico">
+                    <a href="Films.html?id=Duna">
+                    <div class="filme6">
+                    </div>
+                    <div class="conteudo">
+                        <img class="logos" src="assets/DunaLogo.webp">
+                    </div>
+                    </a>
+                </div>
+
+            </div>
+        </div >
+
+        <button class="botaoE">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-left-fill" viewBox="0 0 16 16">
+                <path d="m3.86 8.753 5.482 4.796c.646.566 1.658.106 1.658-.753V3.204a1 1 0 0 0-1.659-.753l-5.48 4.796a1 1 0 0 0 0 1.506z"/>
+            </svg>
+        </button>
+        <button class="botaoD">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-caret-right-fill" viewBox="0 0 16 16">
+                <path d="m12.14 8.753-5.482 4.796c-.646.566-1.658.106-1.658-.753V3.204a1 1 0 0 1 1.659-.753l5.48 4.796a1 1 0 0 1 0 1.506z"/>
+            </svg>
+        </button>
+        
+    </div> 
+
+
+
+
+  
+    
+    <footer>
+        <div class="footer-container">
+            <p class="copyright-text">
+                © 2026 • <strong>Projeto de Portfólio</strong> • Desenvolvido por Matheus Nunes.
+            </p>
+            <p class="disclaimer">
+                Este é um projeto sem fins lucrativos, criado para demonstrar habilidades em 
+                Design e Front-end. Nenhuma violação de direitos autorais é pretendida.
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+</html>
+
+
+
+
